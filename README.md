@@ -3,7 +3,7 @@
 
 # Aksel Aghajanyan
 
-**AI/ML & Data Science Student | Python Developer | Creator of OpenKL | Technical Author & Medium Writer**
+**AI/ML & Data Science Student | Python Developer | Creator of OpenKL | Technical Author & Medium Writer | Focus: Computer Vision & LLM Pretraining**
 
 *Also building [PyTekt](https://www.linkedin.com/company/pytekt/?viewAsMember=true) (Open Research Toolkit) and [OpenKL](https://github.com/Aksel588/openkl) (Hardware-Accelerated Columnar Engine).*
 
@@ -18,13 +18,15 @@
 
 ## About
 
-Hi, I'm **Aksel**, a data scientist and ML researcher from **Armenia**, focused on applied machine learning, mathematical modeling, and intelligent systems grounded in strong mathematical and engineering foundations.
+I'm an AI/ML and Data Science student and Python developer based in **Yerevan, Armenia**, working at the intersection of applied statistical analysis, data science, and production-ready engineering. I pair strong low-level implementation with a deliberate focus on how high-performance systems are architected, evaluated, and deployed.
 
-I am particularly interested in **deep learning**, **large language models**, and how advanced AI systems are trained, optimized, and deployed efficiently.
+Driven by a deep foundation in theoretical mathematics, linear algebra, and calculus, I specialize in high-performance data pipelines, advanced EDA, and precise feature engineering. My current learning and research focus is **computer vision** and **LLM pretraining**, alongside representation learning and the mathematical foundations of modern AI systems.
 
-I write **scientific articles** on [Medium](https://medium.com/@AkselAghajanyan) and enjoy **reading**, **studying**, and **doing research**—especially at the intersection of mathematics, ML theory, and intelligent systems.
+I build open-source infrastructure to streamline research workflows. This includes the **PyTekt** ecosystem, featuring the PyTekt scientific simulation library and the PyTekt Agent, an autonomous framework for connecting custom APIs and building intelligent applications, alongside **OpenKL**, a library I created for low-level GPU optimization to accelerate heavy compute and machine learning workloads. I also write technical articles on [Medium](https://medium.com/@AkselAghajanyan) and author research papers.
 
-**Top skills:** Python · Artificial Intelligence · Machine Learning · Deep Learning · Data Science
+Open to research collaboration, hardware-accelerated ML engineering opportunities, and strategic industry partnerships.
+
+**Top skills:** Python · R · Artificial Intelligence · Machine Learning · Deep Learning · Data Science · C++ · Unreal Engine
 
 ---
 
@@ -114,20 +116,6 @@ Agents · DL & LLMs · math for AI · GPU inference · reliable, scalable AI sys
 
 ---
 
-## Community — AIDT (AI & Data Tech)
-
-Welcome to **AIDT** — a tech community and daily feed for the latest in Artificial Intelligence, Machine Learning, and Data Science. Join us for breakthrough research, tech news, and discussions on the technologies shaping the future.
-
-- Daily updates on AI, Machine Learning, and Data Science
-- Breakthrough research papers and industry developments
-- Discussions on modern AI architectures and tech innovations
-
-[![Join on Telegram](https://img.shields.io/badge/Join_on_Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AIanDT)
-
-*Join on Telegram: [t.me/AIanDT](https://t.me/AIanDT)*
-
----
-
 ## Let's connect
 
 Open to **research collaboration**, **internships**, and **ML engineering** opportunities. Happy to discuss AI, deep learning, or building intelligent systems.
@@ -147,6 +135,5 @@ Reach out via [LinkedIn](https://linkedin.com/in/aksel-aghajanyan) · more at [a
 [![GitHub](https://img.shields.io/badge/GitHub-AkseL588-181717?style=flat-square&logo=github)](https://github.com/AkseL588)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aksel%20Aghajanyan-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/aksel-aghajanyan)
 [![Website](https://img.shields.io/badge/Website-akselaghajanyan.xyz-0d9488?style=flat-square)](https://akselaghajanyan.xyz)
-[![Telegram](https://img.shields.io/badge/Telegram-AIDT-2CA5E0?style=flat-square&logo=telegram)](https://t.me/AIanDT)
 
 </div>
