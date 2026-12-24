@@ -2,7 +2,7 @@
 
 AI/ML & Data Science student · Python developer · Creator of OpenKL
 
-**Personal Website:** [akselaghajanyan.space](https://akselaghajanyan.space)
+**Personal Website:** [akselaghajanyan.space](https://akselaghajanyan.space)<br>
 **AI & Research:** [ai.akselaghajanyan.space](https://ai.akselaghajanyan.space)
 
 ## About Computer Vision
