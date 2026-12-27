@@ -1,6 +1,6 @@
 # Aksel Aghajanyan
 
-AI/ML Student Researcher · Python Developer · Creator of OpenKL
+Student Researcher in Al | Computer Vision & LLM Pretraining
 
 **Personal Website:** [akselaghajanyan.space](https://akselaghajanyan.space)<br>
 **AI & Research:** [ai.akselaghajanyan.space](https://ai.akselaghajanyan.space)
