@@ -11,7 +11,7 @@ My primary interests are computer vision and large language model pretraining. I
 
 ## Projects
 
-- **[OpenKL](https://github.com/Aksel588/openkl)** — A hardware-accelerated columnar analytical engine for ML and big data, built with C++ and Python, with Metal/CUDA acceleration and a Pandas-compatible interface.
+- **[OpenKL](https://github.com/Aksel588/openkl)** — A high-performance, hardware-accelerated dataframe engine for machine learning.
 - **[PyTekt](https://www.linkedin.com/company/pytekt/)** — An open research toolkit for applied machine learning and intelligent systems.
 
 ## Book
@@ -19,7 +19,7 @@ My primary interests are computer vision and large language model pretraining. I
 **[The Human Language of AI](https://www.akselaghajanyan.space/book/the-human-language-of-ai.pdf)**  
 Digital edition · 2026
 
-*New book coming soon.*
+*New book coming in 2027.*
 
 ## Links
 
